@@ -48,7 +48,7 @@ An advanced AI research agent built using the Agno Agent framework, Together AI'
    - Get Composio API key from [Composio](https://composio.ai)
    - Add these to a `.env` file or enter them in the app sidebar
 3. **Run the Application**
-
+    
    ```bash
    pip install streamlit
    streamlit run ai_domain_deep_research_agent.py
