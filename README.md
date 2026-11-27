@@ -70,7 +70,7 @@ An advanced AI research agent built using the Agno Agent framework, Together AI'
 - **Together AI**: Provides the Qwen 3 235B model for advanced language processing
 - **Composio Tools**: Integrates search engines and Google Docs functionality
 - **Streamlit**: Powers the user interface with interactive elements
-
+     
 ## Example Use Cases:      
 
 - **Academic Research**: Quickly gather information on academic topics across various disciplines
