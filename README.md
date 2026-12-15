@@ -65,7 +65,7 @@ An advanced AI research agent built using the Agno Agent framework, Together AI'
 7. View the report in the app and access it in Google Docs
 
 ## Technical Details:
-
+   
 - **Agno Framework**: Used for creating and orchestrating AI agents
 - **Together AI**: Provides the Qwen 3 235B model for advanced language processing
 - **Composio Tools**: Integrates search engines and Google Docs functionality
