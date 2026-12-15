@@ -9,7 +9,7 @@ An advanced AI research agent built using the Agno Agent framework, Together AI'
 - 🧠 **Intelligent Question Generation**:
 
   - Automatically generates 5 specific research questions about your topic
-  - Tailors questions to your specified domain
+  - Tailors questions to your specified domain   
   - Focuses on creating yes/no questions for clear research outcomes
 - 🔎 **Multi-Source Research**:
            
