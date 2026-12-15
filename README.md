@@ -77,7 +77,7 @@ An advanced AI research agent built using the Agno Agent framework, Together AI'
 - **Market Analysis**: Research market trends, competitors, and industry developments
 - **Policy Research**: Analyze policy implications and historical context
 - **Technology Evaluation**: Research emerging technologies and their potential impact
-
+   
 ## Dependencies
 
 - agno
