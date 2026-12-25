@@ -50,7 +50,7 @@ An advanced AI research agent built using the Agno Agent framework, Together AI'
 3. **Run the Application**
     
    ```bash
-   pip install streamlit
+   pip install streamlit        
    streamlit run ai_domain_deep_research_agent.py
    ```      
 
